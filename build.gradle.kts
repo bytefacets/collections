@@ -76,7 +76,7 @@ subprojects {
     val slfApiVersion = extra["slfApiVersion"] as String
     val junitVersion = "5.13.4"
     val hamcrestVersion = "2.2"
-    val mockitoVersion = "5.23.0" // https://mvnrepository.com/artifact/org.mockito/mockito-core
+    val mockitoVersion = "5.25.0" // https://mvnrepository.com/artifact/org.mockito/mockito-core
     val jakartaAnnotationVersion = "3.0.0"
 
     val mockitoAgent = configurations.create("mockitoAgent")
